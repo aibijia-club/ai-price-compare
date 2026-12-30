@@ -1,0 +1,189 @@
+{
+  "source": "AI比价网（aibijia.club）",
+  "license": "CC BY 4.0",
+  "date": "2026-12-30",
+  "plans": [
+    {
+      "name": "ChatGPT Plus",
+      "us": "¥134",
+      "low": "¥104（菲律宾 · App Store）",
+      "topup": "¥37.5",
+      "account": "¥22",
+      "id": "gpt-plus"
+    },
+    {
+      "name": "Claude Pro",
+      "us": "¥134",
+      "low": "¥119（巴基斯坦 · App Store）",
+      "topup": "—",
+      "account": "—",
+      "id": "claude-pro"
+    },
+    {
+      "name": "Gemini Pro",
+      "us": "¥134",
+      "low": "¥114（巴西 · App Store）",
+      "topup": "¥38",
+      "account": "¥29.05",
+      "id": "gemini-pro"
+    },
+    {
+      "name": "Grok Premium",
+      "us": "¥200",
+      "low": "¥168（土耳其 · App Store）",
+      "topup": "¥181",
+      "account": "¥227",
+      "id": "grok-premium"
+    },
+    {
+      "name": "ChatGPT Pro 200",
+      "us": "¥1,336",
+      "low": "¥1,038（菲律宾 · 官网）",
+      "topup": "¥590",
+      "account": "¥500",
+      "id": "gpt-pro-200"
+    },
+    {
+      "name": "Claude Max 5x",
+      "us": "¥668",
+      "low": "¥647（巴西 · 官网）",
+      "topup": "¥720",
+      "account": "¥490",
+      "id": "claude-max-5x"
+    },
+    {
+      "name": "ChatGPT Pro 100",
+      "us": "¥668",
+      "low": "¥571（墨西哥 · 官网）",
+      "topup": "¥555",
+      "account": "¥425",
+      "id": "gpt-pro-100"
+    },
+    {
+      "name": "Claude Max 20x",
+      "us": "¥1,336",
+      "low": "¥1,294（巴西 · 官网）",
+      "topup": "¥1,400",
+      "account": "¥1,400",
+      "id": "claude-max-20x"
+    },
+    {
+      "name": "Gemini Ultra 5x",
+      "us": "—",
+      "low": "¥669（圣文森特和格林纳丁斯 · App Store）",
+      "topup": "¥480",
+      "account": "¥339",
+      "id": "gemini-ultra-5x"
+    },
+    {
+      "name": "ChatGPT Go",
+      "us": "¥53.46",
+      "low": "¥27.13（印度尼西亚 · 官网）",
+      "topup": "¥26",
+      "account": "—",
+      "id": "gpt-go"
+    },
+    {
+      "name": "Grok Plus",
+      "us": "¥53.46",
+      "low": "¥53.46（美国 · 官网）",
+      "topup": "¥51",
+      "account": "¥46.8",
+      "id": "grok-plus"
+    },
+    {
+      "name": "Gemini Plus",
+      "us": "¥33.39",
+      "low": "¥29.51（巴西 · App Store）",
+      "topup": "¥33",
+      "account": "¥54",
+      "id": "gemini-plus"
+    },
+    {
+      "name": "Gemini Ultra 20x",
+      "us": "¥1,338",
+      "low": "¥1,165（土耳其 · App Store）",
+      "topup": "¥800",
+      "account": "¥500",
+      "id": "gemini-ultra-20x"
+    },
+    {
+      "name": "Grok Super",
+      "us": "¥668",
+      "low": "¥601（加拿大 · App Store）",
+      "topup": "¥402",
+      "account": "¥655",
+      "id": "grok-super"
+    },
+    {
+      "name": "ChatGPT Pro 500",
+      "us": "¥3,341",
+      "low": "¥2,854（墨西哥 · 官网）",
+      "topup": "¥1,270",
+      "account": "¥1,029",
+      "id": "gpt-pro-500"
+    },
+    {
+      "name": "Grok Ultra",
+      "us": "¥1,336",
+      "low": "¥1,336（美国 · 官网）",
+      "topup": "¥752",
+      "account": "¥558",
+      "id": "grok-ultra"
+    },
+    {
+      "name": "SuperGrok Lite",
+      "us": "¥66.92",
+      "low": "¥61.25（印度尼西亚 · App Store）",
+      "topup": "—",
+      "account": "—",
+      "id": "supergrok-lite"
+    },
+    {
+      "name": "SuperGrok Heavy",
+      "us": "¥2,007",
+      "low": "¥1,559（菲律宾 · App Store）",
+      "topup": "¥396",
+      "account": "—",
+      "id": "supergrok-heavy"
+    }
+  ],
+  "api": [
+    {
+      "model": "gpt-6-astra",
+      "vendor": "OpenAI",
+      "input": 10,
+      "output": 50
+    },
+    {
+      "model": "claude-opus-5-5",
+      "vendor": "Anthropic",
+      "input": 4,
+      "output": 20
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "vendor": "Google",
+      "input": 1.5,
+      "output": 7.5
+    },
+    {
+      "model": "grok-4.6",
+      "vendor": "xAI",
+      "input": 2,
+      "output": 6
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "input": 1.32,
+      "output": 3.96
+    },
+    {
+      "model": "kimi-k3",
+      "vendor": "月之暗面 Kimi",
+      "input": 3,
+      "output": 15
+    }
+  ]
+}
