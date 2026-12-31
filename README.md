@@ -2,7 +2,7 @@
 
 同一个 AI 会员，官方订阅、换地区订阅、找第三方代充、买成品号，再加上按量付费的 API，价格和风险都不一样。这里把它们放在一张表里，每天更新。
 
-数据日期：2026-12-30，由 [AI比价网（aibijia.club）](https://aibijia.club/) 维护，每天自动同步一次。只比价，不卖商品。注意域名：aibijia.club 和 aibijia.top、aibijia.org 不是一家。
+数据日期：2026-12-31，由 [AI比价网（aibijia.club）](https://aibijia.club/) 维护，每天自动同步一次。只比价，不卖商品。注意域名：aibijia.club 和 aibijia.top、aibijia.org 不是一家。
 
 网页版：[https://aibijia-club.github.io/ai-price-compare/](https://aibijia-club.github.io/ai-price-compare/) · 数据文件：[data/compare.json](data/compare.json)（[CC BY 4.0](LICENSE)，署名“AI比价网，aibijia.club”）
 
@@ -10,24 +10,24 @@
 
 | 套餐 | 官方美区 | 官方最便宜地区 | 第三方代充 | 第三方成品号 |
 | --- | ---: | --- | ---: | ---: |
-| [ChatGPT Plus](https://aibijia-club.github.io/ai-price-compare/gpt-plus/) | ¥134 | ¥104（菲律宾 · App Store） | ¥37.5 | ¥22 |
-| [Claude Pro](https://aibijia-club.github.io/ai-price-compare/claude-pro/) | ¥134 | ¥119（巴基斯坦 · App Store） | — | — |
-| [Gemini Pro](https://aibijia-club.github.io/ai-price-compare/gemini-pro/) | ¥134 | ¥114（巴西 · App Store） | ¥38 | ¥29.05 |
+| [ChatGPT Plus](https://aibijia-club.github.io/ai-price-compare/gpt-plus/) | ¥134 | ¥104（菲律宾 · App Store） | ¥37.5 | ¥21.8 |
+| [Claude Pro](https://aibijia-club.github.io/ai-price-compare/claude-pro/) | ¥134 | ¥118（巴基斯坦 · App Store） | — | — |
+| [Gemini Pro](https://aibijia-club.github.io/ai-price-compare/gemini-pro/) | ¥134 | ¥114（巴西 · App Store） | ¥38 | ¥28.16 |
 | [Grok Premium](https://aibijia-club.github.io/ai-price-compare/grok-premium/) | ¥200 | ¥168（土耳其 · App Store） | ¥181 | ¥227 |
-| [ChatGPT Pro 200](https://aibijia-club.github.io/ai-price-compare/gpt-pro-200/) | ¥1,336 | ¥1,038（菲律宾 · 官网） | ¥590 | ¥500 |
-| [Claude Max 5x](https://aibijia-club.github.io/ai-price-compare/claude-max-5x/) | ¥668 | ¥647（巴西 · 官网） | ¥720 | ¥490 |
-| [ChatGPT Pro 100](https://aibijia-club.github.io/ai-price-compare/gpt-pro-100/) | ¥668 | ¥571（墨西哥 · 官网） | ¥555 | ¥425 |
-| [Claude Max 20x](https://aibijia-club.github.io/ai-price-compare/claude-max-20x/) | ¥1,336 | ¥1,294（巴西 · 官网） | ¥1,400 | ¥1,400 |
-| [Gemini Ultra 5x](https://aibijia-club.github.io/ai-price-compare/gemini-ultra-5x/) | — | ¥669（圣文森特和格林纳丁斯 · App Store） | ¥480 | ¥339 |
-| [ChatGPT Go](https://aibijia-club.github.io/ai-price-compare/gpt-go/) | ¥53.46 | ¥27.13（印度尼西亚 · 官网） | ¥26 | — |
-| [Grok Plus](https://aibijia-club.github.io/ai-price-compare/grok-plus/) | ¥53.46 | ¥53.46（美国 · 官网） | ¥51 | ¥46.8 |
-| [Gemini Plus](https://aibijia-club.github.io/ai-price-compare/gemini-plus/) | ¥33.39 | ¥29.51（巴西 · App Store） | ¥33 | ¥54 |
-| [Gemini Ultra 20x](https://aibijia-club.github.io/ai-price-compare/gemini-ultra-20x/) | ¥1,338 | ¥1,165（土耳其 · App Store） | ¥800 | ¥500 |
-| [Grok Super](https://aibijia-club.github.io/ai-price-compare/grok-super/) | ¥668 | ¥601（加拿大 · App Store） | ¥402 | ¥655 |
-| [ChatGPT Pro 500](https://aibijia-club.github.io/ai-price-compare/gpt-pro-500/) | ¥3,341 | ¥2,854（墨西哥 · 官网） | ¥1,270 | ¥1,029 |
-| [Grok Ultra](https://aibijia-club.github.io/ai-price-compare/grok-ultra/) | ¥1,336 | ¥1,336（美国 · 官网） | ¥752 | ¥558 |
-| [SuperGrok Lite](https://aibijia-club.github.io/ai-price-compare/supergrok-lite/) | ¥66.92 | ¥61.25（印度尼西亚 · App Store） | — | — |
-| [SuperGrok Heavy](https://aibijia-club.github.io/ai-price-compare/supergrok-heavy/) | ¥2,007 | ¥1,559（菲律宾 · App Store） | ¥396 | — |
+| [ChatGPT Pro 200](https://aibijia-club.github.io/ai-price-compare/gpt-pro-200/) | ¥1,335 | ¥1,037（菲律宾 · 官网） | ¥589 | ¥500 |
+| [Claude Max 5x](https://aibijia-club.github.io/ai-price-compare/claude-max-5x/) | ¥668 | ¥646（巴西 · 官网） | ¥720 | ¥490 |
+| [ChatGPT Pro 100](https://aibijia-club.github.io/ai-price-compare/gpt-pro-100/) | ¥668 | ¥568（墨西哥 · 官网） | ¥580 | ¥425 |
+| [Claude Max 20x](https://aibijia-club.github.io/ai-price-compare/claude-max-20x/) | ¥1,335 | ¥1,292（巴西 · 官网） | ¥1,400 | ¥1,400 |
+| [Gemini Ultra 5x](https://aibijia-club.github.io/ai-price-compare/gemini-ultra-5x/) | — | ¥669（圣基茨和尼维斯 · App Store） | ¥394 | ¥337 |
+| [ChatGPT Go](https://aibijia-club.github.io/ai-price-compare/gpt-go/) | ¥53.4 | ¥27.06（印度尼西亚 · 官网） | ¥26 | — |
+| [Grok Plus](https://aibijia-club.github.io/ai-price-compare/grok-plus/) | ¥53.4 | ¥53.4（美国 · 官网） | ¥51 | ¥38.8 |
+| [Gemini Plus](https://aibijia-club.github.io/ai-price-compare/gemini-plus/) | ¥33.34 | ¥29.4（巴西 · App Store） | ¥33.99 | ¥44.9 |
+| [Gemini Ultra 20x](https://aibijia-club.github.io/ai-price-compare/gemini-ultra-20x/) | ¥1,336 | ¥1,165（土耳其 · App Store） | ¥750 | ¥500 |
+| [Grok Super](https://aibijia-club.github.io/ai-price-compare/grok-super/) | ¥668 | ¥599（加拿大 · App Store） | ¥402 | ¥615 |
+| [ChatGPT Pro 500](https://aibijia-club.github.io/ai-price-compare/gpt-pro-500/) | ¥3,338 | ¥2,839（墨西哥 · 官网） | ¥2,400 | ¥1,029 |
+| [Grok Ultra](https://aibijia-club.github.io/ai-price-compare/grok-ultra/) | ¥1,335 | ¥1,335（美国 · 官网） | ¥752 | ¥558 |
+| [SuperGrok Lite](https://aibijia-club.github.io/ai-price-compare/supergrok-lite/) | ¥66.82 | ¥61.14（印度尼西亚 · App Store） | — | — |
+| [SuperGrok Heavy](https://aibijia-club.github.io/ai-price-compare/supergrok-heavy/) | ¥2,005 | ¥1,557（菲律宾 · App Store） | ¥396 | — |
 
 官方价按当日汇率折成人民币；第三方价格只算有货、最近核对过的标准商品。代充开在你自己的账号上，成品号是店家的账号，两列不是同一种东西。
 
