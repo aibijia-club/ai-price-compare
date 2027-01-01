@@ -1,21 +1,21 @@
 ---
 permalink: /gpt-pro-200/
-title: "ChatGPT Pro 200 哪种买法便宜？官方、换区、第三方和 API 对照（2026-12-31）"
-description: "ChatGPT Pro 200 每月：官方美区 ¥1,335，官方最便宜的地区 ¥1,037（菲律宾 · 官网）；第三方代充 ¥589 起，成品号 ¥500 起。每日更新。"
+title: "ChatGPT Pro 200 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-01）"
+description: "ChatGPT Pro 200 每月：官方美区 ¥1,335，官方最便宜的地区 ¥1,037（菲律宾 · App Store）；第三方代充 ¥590 起，成品号 ¥500 起。每日更新。"
 ---
 # ChatGPT Pro 200：几种买法各多少钱
 
-2026-12-31 的价格：官方美区 ¥1,335，官方最便宜的地区 ¥1,037（菲律宾 · 官网）；第三方代充 ¥589 起，成品号 ¥500 起。
+2027-01-01 的价格：官方美区 ¥1,335，官方最便宜的地区 ¥1,037（菲律宾 · App Store）；第三方代充 ¥590 起，成品号 ¥500 起。
 
 | 买法 | 价格 | 会员在谁的账号上 | 适合谁 |
 | --- | --- | --- | --- |
 | [官方订阅 · 美区](https://aibijia.club/official/gpt-pro-200) | ¥1335/月 | 自己的账号 | 有海外信用卡，要最稳的 |
 | [官方订阅 · 菲律宾](https://aibijia.club/official/gpt-pro-200) | ¥1037/月 | 自己的账号 | 能用当地账号和付款方式的 |
-| [卡网代充](https://aibijia.club/subscriptions/gpt-pro-200/topup) | ¥589 起（750 家） | 自己的账号 | 已有账号、没有海外卡 |
-| [卡网卡密](https://aibijia.club/subscriptions/gpt-pro-200/cdk) | ¥582 起（350 家） | 自己的账号，自己兑换 | 不想把账号交给店家 |
+| [卡网代充](https://aibijia.club/subscriptions/gpt-pro-200/topup) | ¥590 起（767 家） | 自己的账号 | 已有账号、没有海外卡 |
+| [卡网卡密](https://aibijia.club/subscriptions/gpt-pro-200/cdk) | ¥610 起（352 家） | 自己的账号，自己兑换 | 不想把账号交给店家 |
 | [卡网成品号](https://aibijia.club/subscriptions/gpt-pro-200/account) | ¥500 起（149 家） | 店家注册的新账号 | 只求便宜，能接受换号 |
-| [卡网车位](https://aibijia.club/subscriptions/gpt-pro-200/seat) | ¥454 起（7 家） | 几个人合用 | 偶尔用，不介意共用 |
-| [官方 API](https://aibijia.club/api-price) | gpt-6.3-astra 输入 ¥53.40、输出 ¥267 / 百万 token | 按量付费，不含会员 | 写程序调用、用量不大 |
+| [卡网车位](https://aibijia.club/subscriptions/gpt-pro-200/seat) | ¥480 起（5 家） | 几个人合用 | 偶尔用，不介意共用 |
+| [官方 API](https://aibijia.club/api-price) | gpt-6.3-astra 输入 ¥53.41、输出 ¥267 / 百万 token | 按量付费，不含会员 | 写程序调用、用量不大 |
 | [GPT 中转站](https://aibijia.club/relay/gpt) | 官方 1 美元的用量付 0.1 元起，中位 0.3 元 | 按量付费，不含会员 | 接 API 工具，想用人民币付 |
 
 官方价是官网和 App Store 的标价，部分地区另加税。第三方价格是有货标准商品的最低标价，最低的那条往往条件特殊，下单前看清质保。

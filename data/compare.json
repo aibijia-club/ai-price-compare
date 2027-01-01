@@ -1,11 +1,11 @@
 {
   "source": "AI比价网（aibijia.club）",
   "license": "CC BY 4.0",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "plans": [
     {
       "name": "ChatGPT Plus",
-      "us": "¥134",
+      "us": "¥133",
       "low": "¥104（菲律宾 · App Store）",
       "topup": "¥37.5",
       "account": "¥21.8",
@@ -21,16 +21,16 @@
     },
     {
       "name": "Gemini Pro",
-      "us": "¥134",
-      "low": "¥114（巴西 · App Store）",
+      "us": "¥133",
+      "low": "¥113（巴西 · App Store）",
       "topup": "¥38",
-      "account": "¥28.16",
+      "account": "¥30",
       "id": "gemini-pro"
     },
     {
       "name": "Grok Premium",
       "us": "¥200",
-      "low": "¥168（土耳其 · App Store）",
+      "low": "¥167（土耳其 · App Store）",
       "topup": "¥181",
       "account": "¥227",
       "id": "grok-premium"
@@ -38,15 +38,15 @@
     {
       "name": "ChatGPT Pro 200",
       "us": "¥1,335",
-      "low": "¥1,037（菲律宾 · 官网）",
-      "topup": "¥589",
+      "low": "¥1,037（菲律宾 · App Store）",
+      "topup": "¥590",
       "account": "¥500",
       "id": "gpt-pro-200"
     },
     {
       "name": "Claude Max 5x",
       "us": "¥668",
-      "low": "¥646（巴西 · 官网）",
+      "low": "¥642（巴西 · 官网）",
       "topup": "¥720",
       "account": "¥490",
       "id": "claude-max-5x"
@@ -54,15 +54,15 @@
     {
       "name": "ChatGPT Pro 100",
       "us": "¥668",
-      "low": "¥568（墨西哥 · 官网）",
-      "topup": "¥580",
+      "low": "¥567（墨西哥 · 官网）",
+      "topup": "¥579",
       "account": "¥425",
       "id": "gpt-pro-100"
     },
     {
       "name": "Claude Max 20x",
       "us": "¥1,335",
-      "low": "¥1,292（巴西 · 官网）",
+      "low": "¥1,285（巴西 · 官网）",
       "topup": "¥1,400",
       "account": "¥1,400",
       "id": "claude-max-20x"
@@ -70,47 +70,47 @@
     {
       "name": "Gemini Ultra 5x",
       "us": "—",
-      "low": "¥669（圣基茨和尼维斯 · App Store）",
-      "topup": "¥394",
-      "account": "¥337",
+      "low": "¥663（中国台湾 · App Store）",
+      "topup": "¥500",
+      "account": "¥346",
       "id": "gemini-ultra-5x"
     },
     {
       "name": "ChatGPT Go",
-      "us": "¥53.4",
-      "low": "¥27.06（印度尼西亚 · 官网）",
+      "us": "¥53.41",
+      "low": "¥27.07（印度尼西亚 · App Store）",
       "topup": "¥26",
       "account": "—",
       "id": "gpt-go"
     },
     {
       "name": "Grok Plus",
-      "us": "¥53.4",
-      "low": "¥53.4（美国 · 官网）",
+      "us": "¥53.41",
+      "low": "¥53.41（美国 · 官网）",
       "topup": "¥51",
-      "account": "¥38.8",
+      "account": "¥46.8",
       "id": "grok-plus"
     },
     {
       "name": "Gemini Plus",
-      "us": "¥33.34",
-      "low": "¥29.4（巴西 · App Store）",
-      "topup": "¥33.99",
-      "account": "¥44.9",
+      "us": "¥33.31",
+      "low": "¥29.18（巴西 · App Store）",
+      "topup": "¥32.09",
+      "account": "¥54",
       "id": "gemini-plus"
     },
     {
       "name": "Gemini Ultra 20x",
-      "us": "¥1,336",
-      "low": "¥1,165（土耳其 · App Store）",
+      "us": "¥1,335",
+      "low": "¥1,235（菲律宾 · App Store）",
       "topup": "¥750",
-      "account": "¥500",
+      "account": "¥280",
       "id": "gemini-ultra-20x"
     },
     {
       "name": "Grok Super",
       "us": "¥668",
-      "low": "¥599（加拿大 · App Store）",
+      "low": "¥596（加拿大 · App Store）",
       "topup": "¥402",
       "account": "¥615",
       "id": "grok-super"
@@ -118,7 +118,7 @@
     {
       "name": "ChatGPT Pro 500",
       "us": "¥3,338",
-      "low": "¥2,839（墨西哥 · 官网）",
+      "low": "¥2,834（墨西哥 · 官网）",
       "topup": "¥2,400",
       "account": "¥1,029",
       "id": "gpt-pro-500"
@@ -133,16 +133,16 @@
     },
     {
       "name": "SuperGrok Lite",
-      "us": "¥66.82",
-      "low": "¥61.14（印度尼西亚 · App Store）",
+      "us": "¥66.76",
+      "low": "¥61（印度尼西亚 · App Store）",
       "topup": "—",
       "account": "—",
       "id": "supergrok-lite"
     },
     {
       "name": "SuperGrok Heavy",
-      "us": "¥2,005",
-      "low": "¥1,557（菲律宾 · App Store）",
+      "us": "¥2,003",
+      "low": "¥1,556（菲律宾 · App Store）",
       "topup": "¥396",
       "account": "—",
       "id": "supergrok-heavy"
