@@ -1,14 +1,14 @@
 {
   "source": "AI比价网（aibijia.club）",
   "license": "CC BY 4.0",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "plans": [
     {
       "name": "ChatGPT Plus",
-      "us": "¥133",
+      "us": "¥134",
       "low": "¥104（菲律宾 · App Store）",
       "topup": "¥37.5",
-      "account": "¥21.8",
+      "account": "¥21.35",
       "id": "gpt-plus"
     },
     {
@@ -21,32 +21,32 @@
     },
     {
       "name": "Gemini Pro",
-      "us": "¥133",
+      "us": "¥134",
       "low": "¥113（巴西 · App Store）",
       "topup": "¥38",
-      "account": "¥30",
+      "account": "¥32.94",
       "id": "gemini-pro"
     },
     {
       "name": "Grok Premium",
       "us": "¥200",
       "low": "¥167（土耳其 · App Store）",
-      "topup": "¥181",
-      "account": "¥227",
+      "topup": "¥178",
+      "account": "¥224",
       "id": "grok-premium"
     },
     {
       "name": "ChatGPT Pro 200",
-      "us": "¥1,335",
+      "us": "¥1,336",
       "low": "¥1,037（菲律宾 · App Store）",
-      "topup": "¥590",
-      "account": "¥500",
+      "topup": "¥585",
+      "account": "¥460",
       "id": "gpt-pro-200"
     },
     {
       "name": "Claude Max 5x",
       "us": "¥668",
-      "low": "¥642（巴西 · 官网）",
+      "low": "¥643（巴西 · 官网）",
       "topup": "¥720",
       "account": "¥490",
       "id": "claude-max-5x"
@@ -55,13 +55,13 @@
       "name": "ChatGPT Pro 100",
       "us": "¥668",
       "low": "¥567（墨西哥 · 官网）",
-      "topup": "¥579",
+      "topup": "¥572",
       "account": "¥425",
       "id": "gpt-pro-100"
     },
     {
       "name": "Claude Max 20x",
-      "us": "¥1,335",
+      "us": "¥1,336",
       "low": "¥1,285（巴西 · 官网）",
       "topup": "¥1,400",
       "account": "¥1,400",
@@ -71,13 +71,13 @@
       "name": "Gemini Ultra 5x",
       "us": "—",
       "low": "¥663（中国台湾 · App Store）",
-      "topup": "¥500",
-      "account": "¥346",
+      "topup": "¥474",
+      "account": "¥198",
       "id": "gemini-ultra-5x"
     },
     {
       "name": "ChatGPT Go",
-      "us": "¥53.41",
+      "us": "¥53.44",
       "low": "¥27.07（印度尼西亚 · App Store）",
       "topup": "¥26",
       "account": "—",
@@ -85,26 +85,26 @@
     },
     {
       "name": "Grok Plus",
-      "us": "¥53.41",
-      "low": "¥53.41（美国 · 官网）",
+      "us": "¥53.44",
+      "low": "¥53.44（美国 · 官网）",
       "topup": "¥51",
-      "account": "¥46.8",
+      "account": "¥72",
       "id": "grok-plus"
     },
     {
       "name": "Gemini Plus",
-      "us": "¥33.31",
-      "low": "¥29.18（巴西 · App Store）",
-      "topup": "¥32.09",
-      "account": "¥54",
+      "us": "¥33.33",
+      "low": "¥29.2（巴西 · App Store）",
+      "topup": "¥32.07",
+      "account": "¥40",
       "id": "gemini-plus"
     },
     {
       "name": "Gemini Ultra 20x",
-      "us": "¥1,335",
+      "us": "¥1,336",
       "low": "¥1,235（菲律宾 · App Store）",
-      "topup": "¥750",
-      "account": "¥280",
+      "topup": "¥400",
+      "account": "¥500",
       "id": "gemini-ultra-20x"
     },
     {
@@ -117,23 +117,23 @@
     },
     {
       "name": "ChatGPT Pro 500",
-      "us": "¥3,338",
-      "low": "¥2,834（墨西哥 · 官网）",
+      "us": "¥3,340",
+      "low": "¥2,835（墨西哥 · 官网）",
       "topup": "¥2,400",
       "account": "¥1,029",
       "id": "gpt-pro-500"
     },
     {
       "name": "Grok Ultra",
-      "us": "¥1,335",
-      "low": "¥1,335（美国 · 官网）",
+      "us": "¥1,336",
+      "low": "¥1,336（美国 · 官网）",
       "topup": "¥752",
       "account": "¥558",
       "id": "grok-ultra"
     },
     {
       "name": "SuperGrok Lite",
-      "us": "¥66.76",
+      "us": "¥66.79",
       "low": "¥61（印度尼西亚 · App Store）",
       "topup": "—",
       "account": "—",
@@ -141,7 +141,7 @@
     },
     {
       "name": "SuperGrok Heavy",
-      "us": "¥2,003",
+      "us": "¥2,004",
       "low": "¥1,556（菲律宾 · App Store）",
       "topup": "¥396",
       "account": "—",

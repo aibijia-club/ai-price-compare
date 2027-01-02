@@ -1,20 +1,20 @@
 ---
 permalink: /gemini-ultra-20x/
-title: "Gemini Ultra 20x 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-01）"
-description: "Gemini Ultra 20x 每月：官方美区 ¥1,335，官方最便宜的地区 ¥1,235（菲律宾 · App Store）；第三方代充 ¥750 起，成品号 ¥280 起。每日更新。"
+title: "Gemini Ultra 20x 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-02）"
+description: "Gemini Ultra 20x 每月：官方美区 ¥1,336，官方最便宜的地区 ¥1,235（菲律宾 · App Store）；第三方代充 ¥400 起，成品号 ¥500 起。每日更新。"
 ---
 # Gemini Ultra 20x：几种买法各多少钱
 
-2027-01-01 的价格：官方美区 ¥1,335，官方最便宜的地区 ¥1,235（菲律宾 · App Store）；第三方代充 ¥750 起，成品号 ¥280 起。
+2027-01-02 的价格：官方美区 ¥1,336，官方最便宜的地区 ¥1,235（菲律宾 · App Store）；第三方代充 ¥400 起，成品号 ¥500 起。
 
 | 买法 | 价格 | 会员在谁的账号上 | 适合谁 |
 | --- | --- | --- | --- |
-| [官方订阅 · 美区](https://aibijia.club/official/gemini-ultra-20x) | ¥1335/月 | 自己的账号 | 有海外信用卡，要最稳的 |
+| [官方订阅 · 美区](https://aibijia.club/official/gemini-ultra-20x) | ¥1336/月 | 自己的账号 | 有海外信用卡，要最稳的 |
 | [官方订阅 · 菲律宾](https://aibijia.club/official/gemini-ultra-20x) | ¥1235/月 | 自己的账号 | 能用当地账号和付款方式的 |
-| [卡网代充](https://aibijia.club/subscriptions/gemini-ultra-20x/topup) | ¥750 起（315 家） | 自己的账号 | 已有账号、没有海外卡 |
+| [卡网代充](https://aibijia.club/subscriptions/gemini-ultra-20x/topup) | ¥850 起（316 家） | 自己的账号 | 已有账号、没有海外卡 |
 | [卡网卡密](https://aibijia.club/subscriptions/gemini-ultra-20x/cdk) | ¥1200 起（54 家） | 自己的账号，自己兑换 | 不想把账号交给店家 |
-| [卡网成品号](https://aibijia.club/subscriptions/gemini-ultra-20x/account) | ¥280 起（102 家） | 店家注册的新账号 | 只求便宜，能接受换号 |
-| [卡网车位](https://aibijia.club/subscriptions/gemini-ultra-20x/seat) | ¥300 起（94 家） | 几个人合用 | 偶尔用，不介意共用 |
+| [卡网成品号](https://aibijia.club/subscriptions/gemini-ultra-20x/account) | ¥500 起（101 家） | 店家注册的新账号 | 只求便宜，能接受换号 |
+| [卡网车位](https://aibijia.club/subscriptions/gemini-ultra-20x/seat) | ¥332 起（93 家） | 几个人合用 | 偶尔用，不介意共用 |
 | [官方 API](https://aibijia.club/api-price) | gemini-4-argon 输入 ¥26.71、输出 ¥134 / 百万 token | 按量付费，不含会员 | 写程序调用、用量不大 |
 | [Gemini 中转站](https://aibijia.club/relay/gemini) | 官方 1 美元的用量付 0.1 元起，中位 0.8 元 | 按量付费，不含会员 | 接 API 工具，想用人民币付 |
 

@@ -1,18 +1,18 @@
 ---
 permalink: /gpt-go/
-title: "ChatGPT Go 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-01）"
-description: "ChatGPT Go 每月：官方美区 ¥53.41，官方最便宜的地区 ¥27.07（印度尼西亚 · App Store）；第三方代充 ¥26 起。每日更新。"
+title: "ChatGPT Go 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-02）"
+description: "ChatGPT Go 每月：官方美区 ¥53.44，官方最便宜的地区 ¥27.07（印度尼西亚 · App Store）；第三方代充 ¥26 起。每日更新。"
 ---
 # ChatGPT Go：几种买法各多少钱
 
-2027-01-01 的价格：官方美区 ¥53.41，官方最便宜的地区 ¥27.07（印度尼西亚 · App Store）；第三方代充 ¥26 起。
+2027-01-02 的价格：官方美区 ¥53.44，官方最便宜的地区 ¥27.07（印度尼西亚 · App Store）；第三方代充 ¥26 起。
 
 | 买法 | 价格 | 会员在谁的账号上 | 适合谁 |
 | --- | --- | --- | --- |
-| [官方订阅 · 美区](https://aibijia.club/official/gpt-go) | ¥53.41/月 | 自己的账号 | 有海外信用卡，要最稳的 |
+| [官方订阅 · 美区](https://aibijia.club/official/gpt-go) | ¥53.44/月 | 自己的账号 | 有海外信用卡，要最稳的 |
 | [官方订阅 · 印度尼西亚](https://aibijia.club/official/gpt-go) | ¥27.07/月 | 自己的账号 | 能用当地账号和付款方式的 |
-| [卡网代充](https://aibijia.club/subscriptions/gpt-go/topup) | ¥26 起（321 家） | 自己的账号 | 已有账号、没有海外卡 |
-| [卡网卡密](https://aibijia.club/subscriptions/gpt-go/cdk) | ¥26 起（235 家） | 自己的账号，自己兑换 | 不想把账号交给店家 |
+| [卡网代充](https://aibijia.club/subscriptions/gpt-go/topup) | ¥26 起（308 家） | 自己的账号 | 已有账号、没有海外卡 |
+| [卡网卡密](https://aibijia.club/subscriptions/gpt-go/cdk) | ¥26 起（238 家） | 自己的账号，自己兑换 | 不想把账号交给店家 |
 | [官方 API](https://aibijia.club/api-price) | gpt-6.3-astra 输入 ¥53.41、输出 ¥267 / 百万 token | 按量付费，不含会员 | 写程序调用、用量不大 |
 | [GPT 中转站](https://aibijia.club/relay/gpt) | 官方 1 美元的用量付 0.1 元起，中位 0.3 元 | 按量付费，不含会员 | 接 API 工具，想用人民币付 |
 

@@ -1,15 +1,15 @@
 ---
 permalink: /supergrok-heavy/
-title: "SuperGrok Heavy 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-01）"
-description: "SuperGrok Heavy 每月：官方美区 ¥2,003，官方最便宜的地区 ¥1,556（菲律宾 · App Store）；第三方代充 ¥396 起。每日更新。"
+title: "SuperGrok Heavy 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-02）"
+description: "SuperGrok Heavy 每月：官方美区 ¥2,004，官方最便宜的地区 ¥1,556（菲律宾 · App Store）；第三方代充 ¥396 起。每日更新。"
 ---
 # SuperGrok Heavy：几种买法各多少钱
 
-2027-01-01 的价格：官方美区 ¥2,003，官方最便宜的地区 ¥1,556（菲律宾 · App Store）；第三方代充 ¥396 起。
+2027-01-02 的价格：官方美区 ¥2,004，官方最便宜的地区 ¥1,556（菲律宾 · App Store）；第三方代充 ¥396 起。
 
 | 买法 | 价格 | 会员在谁的账号上 | 适合谁 |
 | --- | --- | --- | --- |
-| [官方订阅 · 美区](https://aibijia.club/official/supergrok-heavy) | ¥2003/月 | 自己的账号 | 有海外信用卡，要最稳的 |
+| [官方订阅 · 美区](https://aibijia.club/official/supergrok-heavy) | ¥2004/月 | 自己的账号 | 有海外信用卡，要最稳的 |
 | [官方订阅 · 菲律宾](https://aibijia.club/official/supergrok-heavy) | ¥1556/月 | 自己的账号 | 能用当地账号和付款方式的 |
 | [官方 API](https://aibijia.club/api-price) | grok-4.7 输入 ¥13.35、输出 ¥40.06 / 百万 token | 按量付费，不含会员 | 写程序调用、用量不大 |
 | [Grok 中转站](https://aibijia.club/relay/grok) | 官方 1 美元的用量付 0.1 元起，中位 0.3 元 | 按量付费，不含会员 | 接 API 工具，想用人民币付 |

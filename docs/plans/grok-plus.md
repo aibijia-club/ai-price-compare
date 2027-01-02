@@ -1,18 +1,18 @@
 ---
 permalink: /grok-plus/
-title: "Grok Plus 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-01）"
-description: "Grok Plus 每月：官方美区 ¥53.41，官方最便宜的地区 ¥53.41（美国 · 官网）；第三方代充 ¥51 起，成品号 ¥46.8 起。每日更新。"
+title: "Grok Plus 哪种买法便宜？官方、换区、第三方和 API 对照（2027-01-02）"
+description: "Grok Plus 每月：官方美区 ¥53.44，官方最便宜的地区 ¥53.44（美国 · 官网）；第三方代充 ¥51 起，成品号 ¥72 起。每日更新。"
 ---
 # Grok Plus：几种买法各多少钱
 
-2027-01-01 的价格：官方美区 ¥53.41，官方最便宜的地区 ¥53.41（美国 · 官网）；第三方代充 ¥51 起，成品号 ¥46.8 起。
+2027-01-02 的价格：官方美区 ¥53.44，官方最便宜的地区 ¥53.44（美国 · 官网）；第三方代充 ¥51 起，成品号 ¥72 起。
 
 | 买法 | 价格 | 会员在谁的账号上 | 适合谁 |
 | --- | --- | --- | --- |
-| [官方订阅 · 美区](https://aibijia.club/official/grok-plus) | ¥53.41/月 | 自己的账号 | 有海外信用卡，要最稳的 |
-| [卡网代充](https://aibijia.club/subscriptions/grok-plus/topup) | ¥51 起（223 家） | 自己的账号 | 已有账号、没有海外卡 |
-| [卡网卡密](https://aibijia.club/subscriptions/grok-plus/cdk) | ¥50 起（153 家） | 自己的账号，自己兑换 | 不想把账号交给店家 |
-| [卡网成品号](https://aibijia.club/subscriptions/grok-plus/account) | ¥46.80 起（43 家） | 店家注册的新账号 | 只求便宜，能接受换号 |
+| [官方订阅 · 美区](https://aibijia.club/official/grok-plus) | ¥53.44/月 | 自己的账号 | 有海外信用卡，要最稳的 |
+| [卡网代充](https://aibijia.club/subscriptions/grok-plus/topup) | ¥51 起（225 家） | 自己的账号 | 已有账号、没有海外卡 |
+| [卡网卡密](https://aibijia.club/subscriptions/grok-plus/cdk) | ¥50 起（154 家） | 自己的账号，自己兑换 | 不想把账号交给店家 |
+| [卡网成品号](https://aibijia.club/subscriptions/grok-plus/account) | ¥72 起（43 家） | 店家注册的新账号 | 只求便宜，能接受换号 |
 | [官方 API](https://aibijia.club/api-price) | grok-4.7 输入 ¥13.35、输出 ¥40.06 / 百万 token | 按量付费，不含会员 | 写程序调用、用量不大 |
 | [Grok 中转站](https://aibijia.club/relay/grok) | 官方 1 美元的用量付 0.1 元起，中位 0.3 元 | 按量付费，不含会员 | 接 API 工具，想用人民币付 |
 
